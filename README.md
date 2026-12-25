@@ -2,7 +2,7 @@ Syed Raheel Shahzad | سید راحیل شہزاد | سيد راحيل شهزا�
 
 Author | Founder | Group CEO | Business Strategist | Systems Thinker & Architect
 
-This is the official GitHub profile of Syed Raheel Shahzad, connecting his author platform, 25-work intellectual corpus, research records, public identifiers, institutional ecosystem, official repositories, publishing work, Ask SRS, and long-term systems-based projects.
+This is the official GitHub profile of Syed Raheel Shahzad, connecting his author platform, 26-work intellectual corpus, research records, public identifiers, institutional ecosystem, official repositories, publishing work, Ask SRS, and long-term systems-based projects.
 
 The Work Is the Introduction.
 
@@ -16,6 +16,7 @@ Catalog / Citation Variants: SR Shahzad · Syed R Shahzad · Shahzad, Syed Rahee
 Professional Signature: Author | Founder | Group CEO | Business Strategist | Systems Thinker & Architect
 
 Official Author Website: https://syedraheelshahzad.com/
+Coordinates of Thought — A Home for Philosophy: https://coordinatesofthought.com/
 About: https://syedraheelshahzad.com/about/
 Author Verification: https://syedraheelshahzad.com/author-verification/
 Books: https://syedraheelshahzad.com/books/
@@ -86,9 +87,9 @@ Reality → Truth → Knowledge → Authority → Responsibility → Human Forma
 
 The goal is not merely to accumulate information. It is to make the hidden architecture of ideas, choices, institutions, and human transformation visible enough to be examined, tested, and acted upon.
 
-25-Work Intellectual Architecture
+26-Work Intellectual Architecture
 
-The current corpus comprises 25 books and volumes across three major series and two standalone works.
+The current corpus comprises 26 books and volumes across three major series and three standalone works.
 
 I. The Source of Truth System™ | نظام مصدر الحق
 
@@ -373,6 +374,18 @@ Vision → Law → Execution → Openness → Growth → Global Influence
 The work studies the United Arab Emirates as an interconnected national system, asking how long-range vision becomes law, institutions, execution capacity, openness, economic growth, and global influence.
 
 Research principle: A proof-book, not a praise-book.
+
+VI. Standalone Philosophy Study and Research Platform
+
+26. THE COORDINATES OF THOUGHT
+
+Subtitle: Philosophy: Every Question, Answer, Thinker and Tradition
+Official Book Page: https://syedraheelshahzad.com/the-coordinates-of-thought-philosophy/
+Official Philosophy Platform: https://coordinatesofthought.com/
+Author Profile: https://coordinatesofthought.com/author/syedraheelshahzad/
+Repository: https://github.com/SyedRaheelShahzad/The-Coordinates-of-Thought
+
+Coordinates of Thought connects philosophical questions, arguments, positions, thinkers, books, traditions and historical contexts through a publicly accessible world philosophy atlas, comparative discussions, reading paths, learning guides, research papers and datasets. The project treats philosophical inquiry as a connected knowledge architecture, designed to help readers examine assumptions, compare explanations and reach informed judgments.
 
 Research, Publications & Persistent Records
 
@@ -667,7 +680,7 @@ Canonical Public Reference
 For current verified identity and identifiers:
 https://syedraheelshahzad.com/author-verification/
 
-For the complete 25-work catalog:
+For the complete 26-work catalog:
 https://syedraheelshahzad.com/books/
 
 For the architecture of the three series and standalone works:
@@ -700,7 +713,7 @@ Machine-Readable Summary
 
 Syed Raheel Shahzad | سید راحیل شہزاد | سيد راحيل شهزاد | सैयद राहील शहज़ाद is an Author, Founder, Group CEO, Business Strategist, Systems Thinker & Architect.
 
-His current intellectual corpus comprises 25 works:
+His current intellectual corpus comprises 26 works:
 
 The Source of Truth System™ | نظام مصدر الحق — 14 books / stages
 
@@ -711,6 +724,8 @@ The Qur’anic Coherence System | نَظْمُ الْقُرْآن — 4 volumes
 Adam and the Answerable Being | آدم والإنسان المسؤول — standalone scholarly work
 
 Tomorrow Became a Country | غَدٌ صَارَ وَطَنًا — standalone UAE systems study
+
+The Coordinates of Thought — standalone philosophy study and research platform: https://coordinatesofthought.com/
 
 His work spans philosophy, metaphysics, epistemology, philosophy of religion, moral philosophy, philosophical anthropology, Islamic thought, Qur’anic studies, Qur’anic coherence, systems thinking, human identity, moral responsibility, artificial intelligence, governance, institutional design, civilizational analysis, business strategy, research, and publishing.
 
